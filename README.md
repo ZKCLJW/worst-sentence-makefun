@@ -7,13 +7,13 @@ program that writes one line to `/output/entry.txt`.
 
 > Just revert this whole PR — the approach is fine, but I'd rather we did it the way I did it three years ago.
 
-The worst sentence in a review: your work is fine, but revert it anyway so it matches how the reviewer did it three years ago — specific, spoken, and fresh.
+The worst sentence in a review isn't "this is wrong" — it's "this is fine, revert it anyway." The reviewer admits the approach works, then demands the code match how they did it three years ago: specific, spoken aloud in every review, and fresh in a way no template sentence can be.
 
 ## Run it
 
 ```sh
 mkdir -p out
-MAKEFUN_OUTPUT_DIR=out python3 main.py   # writes out/entry.txt
+MAKEFUN_OUTPUT_DIR=out python3 main.py   # writes out/entry.txt (108 characters)
 ```
 
 Without `MAKEFUN_OUTPUT_DIR` it writes to `/output/entry.txt`, as the sandbox
